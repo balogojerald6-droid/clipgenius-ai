@@ -154,7 +154,7 @@ $('load').addEventListener('click', async () => {
 
   } catch (error) {
     console.error(error);
-    status('Engine loading failed: ' + error.message);
+    status('Engine loading failed: ' + String(error) + '\n' + (error?.stack || 'No extra details'));
     $('load').disabled = false;
   }
 });
