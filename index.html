@@ -133,8 +133,8 @@ $('load').addEventListener('click', async () => {
 
     await ffmpeg.load({
       classWorkerURL:
-        new URL('./worker.js', window.location.href).href,
-
+  new URL('./worker.js', window.location.href).href,
+     
       coreURL: await toBlobURL(
         base + '/ffmpeg-core.js',
         'text/javascript'
